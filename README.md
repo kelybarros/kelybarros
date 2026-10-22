@@ -1,13 +1,13 @@
 <!--
   KELY BARROS - PERFIL DO GITHUB
-  Desenvolvedora Full Stack | Freelancer | Sistemas Web Modernos
+  Desenvolvedora Full Stack | Autonoma | Sistemas Web Modernos
 -->
 
 <div align="center">
 
 # Kely Barros
 
-### Desenvolvedora Full Stack (Júnior) | Freelancer | React • Node.js • APIs
+### Desenvolvedora Full Stack | Autonoma | React • Node.js • APIs
 
 > *Construindo produtos digitais escaláveis com arquitetura limpa e tecnologias modernas.*
 
@@ -21,7 +21,7 @@
 
 ## Sobre Mim
 
-Sou uma **Desenvolvedora Full Stack (Júnior) brasileira**, atuando como **freelancer** no desenvolvimento de aplicações web modernas, escaláveis e preparadas para ambientes de produção.
+Sou uma **Desenvolvedora Full Stack brasileira**, atuando no desenvolvimento de aplicações web modernas, escaláveis e preparadas para ambientes de produção.
 
 Desenvolvo soluções completas, desde a criação de **interfaces front-end** até o desenvolvimento de **back-end, APIs e bancos de dados**, sempre priorizando arquitetura organizada, código limpo, desempenho e uma excelente experiência para o usuário.
 
@@ -95,11 +95,9 @@ Ambientes containerizados para garantir consistência no desenvolvimento e na im
 
 ## Objetivos
 
-- Evoluir como **Desenvolvedora Full Stack (Júnior → Pleno)**
-- Atuar em projetos remotos e internacionais
+- Evoluir como **Desenvolvedora Full Stack**
 - Desenvolver aplicações SaaS e plataformas escaláveis
 - Aprofundar conhecimentos em arquitetura de software
-- Criar aplicações robustas e preparadas para produção
 
 ---
 
