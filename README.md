@@ -40,5 +40,5 @@ Também trabalho com APIs REST.
  
 ## Contato
  
-[LinkedIn](https://www.linkedin.com/in/kely-barros/) · [E-mail](mailto:contato@kelybarros.com) · [Website](https://kelybarros.com/)
+[LinkedIn](https://www.linkedin.com/in/kely-barros/) · [Website](https://kelybarros.com/)
  
