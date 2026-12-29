@@ -19,8 +19,6 @@
   <img src="https://img.shields.io/badge/MongoDB-F7F0E8?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Docker-F7F0E8?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
   <img src="https://img.shields.io/badge/Git-F7F0E8?style=for-the-badge&logo=git&logoColor=F05032" alt="Git" />
-  <img src="https://img.shields.io/badge/AWS-F7F0E8?style=for-the-badge&logo=amazonaws&logoColor=FF9900" alt="AWS" />
-  <img src="https://img.shields.io/badge/Kafka-F7F0E8?style=for-the-badge&logo=apachekafka&logoColor=231F20" alt="Kafka" />
 </p>
 
 <p align="center">
