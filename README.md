@@ -16,7 +16,6 @@
   <img src="https://img.shields.io/badge/React-F7F0E8?style=for-the-badge&logo=react&logoColor=61DAFB" alt="React" />
   <img src="https://img.shields.io/badge/Prisma-F7F0E8?style=for-the-badge&logo=prisma&logoColor=2D3748" alt="Prisma" />
   <img src="https://img.shields.io/badge/REST_APIs-F7F0E8?style=for-the-badge&logoColor=722F40" alt="REST APIs" />
-  <img src="https://img.shields.io/badge/SQL-F7F0E8?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="SQL" />
   <img src="https://img.shields.io/badge/PostgreSQL-F7F0E8?style=for-the-badge&logo=postgresql&logoColor=4169E1" alt="PostgreSQL" />
   <img src="https://img.shields.io/badge/MongoDB-F7F0E8?style=for-the-badge&logo=mongodb&logoColor=47A248" alt="MongoDB" />
   <img src="https://img.shields.io/badge/Docker-F7F0E8?style=for-the-badge&logo=docker&logoColor=2496ED" alt="Docker" />
