@@ -1,11 +1,10 @@
  <div align="center">
 
-<h1>
-  <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=36&color=722F40&center=true&vCenter=true&repeat=false&width=500&height=60&lines=Hi%2C+Kely+aqui!" alt="Hi, Kely aqui!" />
-</h1>
+<h1>  
+ <img src="https://readme-typing-svg.demolab.com?font=Orbitron&weight=700&size=36&color=F7F0E8&background=722F40&center=true&vCenter=true&repeat=false&width=550&height=85&lines=Hi%2C+Kely+aqui!" alt="Hi, Kely aqui!" /> </h1>
 
-<p>
-  <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=500&size=21&color=78665C&center=true&vCenter=true&repeat=false&width=500&height=40&lines=Desenvolvedora+Full+Stack" alt="Desenvolvedora Full Stack" />
+<p> 
+ <img src="https://readme-typing-svg.demolab.com?font=Share+Tech+Mono&weight=500&size=21&color=78665C&center=true&vCenter=true&repeat=false&width=500&height=40&lines=Desenvolvedora+Full+Stack" alt="Desenvolvedora Full Stack" />
 </p>
 
 </div>
